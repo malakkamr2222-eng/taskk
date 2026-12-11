@@ -1,0 +1,46 @@
+body {
+  background-color: #24353f;
+}
+
+.auth-box {
+  width: 100%;
+  max-width: 650px;
+  background-color: #24353f;
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 0.6);
+}
+
+.brand-title {
+  color: #17a2b8;
+}
+
+.custom-input {
+  background-color: transparent;
+  border-color: #ced4da;
+  color: #fff;
+}
+
+.custom-input::placeholder {
+  color: #b6c2c9;
+}
+
+.custom-input:focus {
+  background-color: transparent;
+  border-color: #17a2b8;
+  color: #fff;
+  box-shadow: none;
+}
+
+.btn-custom {
+  border-color: #17a2b8;
+  color: #17a2b8;
+}
+
+.btn-custom:hover {
+  background-color: #17a2b8;
+  color: #fff;
+}
+
+.msg-box {
+  min-height: 22px;
+  font-size: 14px;
+}
